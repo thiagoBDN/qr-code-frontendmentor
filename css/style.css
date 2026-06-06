@@ -1,0 +1,90 @@
+*::after,
+*::before,
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+    --white: hsl(0, 0%, 100%);
+    --slate-300: hsl(212, 45%, 89%);
+    --slate-500: hsl(216, 15%, 48%);
+    --slate-900: hsl(218, 44%, 22%);
+
+    --font-size-lg: 22px;
+    --font-size-sm: 15px;
+
+    --line-height-lg: 1.2;
+    --line-height-sm: 1.4;
+
+    --letter-spacing-lg: 0;
+    --letter-spacing-sm: 0.2px;
+}
+
+body {
+  background-color: var(--slate-300);
+  font-family: 'Outfit', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+
+
+.container{
+    width: 320px;
+}
+
+.card{
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+
+    background-color: var(--white);
+
+    gap: 24px;
+
+    border-radius: 20px;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 16px;
+}
+
+.card-text{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.card h1{
+    font-size: var(--font-size-lg);
+    line-height: var(--line-height-lg);
+    letter-spacing: var(--letter-spacing-lg);
+
+    color: var(--slate-900);
+}
+
+.card p{
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-sm);
+    letter-spacing: var(--letter-spacing-sm);
+
+    color: var(--slate-500);
+}   
+
+
+
+.attribution {
+    font-size: 0.6875rem; text-align: center; 
+}
+    
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
